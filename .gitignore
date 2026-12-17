@@ -1,0 +1,40 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# .NET 8 (warehouse-erp-dotnet)
+warehouse-erp-dotnet/**/bin/
+warehouse-erp-dotnet/**/obj/
+warehouse-erp-dotnet/.vs/
+warehouse-erp-dotnet/**/*.user
+
+# PHP / Laravel 11 (storefront-laravel)
+storefront-laravel/vendor/
+storefront-laravel/node_modules/
+storefront-laravel/.env
+storefront-laravel/storage/*.key
+storefront-laravel/storage/framework/cache/*
+storefront-laravel/storage/framework/sessions/*
+storefront-laravel/storage/framework/views/*
+storefront-laravel/storage/logs/*.log
+storefront-laravel/bootstrap/cache/*.php
+
+# Node / Vue 3 (web-pos-vue)
+web-pos-vue/node_modules/
+web-pos-vue/dist/
+web-pos-vue/.env.local
+
+# Android / Gradle (courier-android-kotlin)
+courier-android-kotlin/.gradle/
+courier-android-kotlin/**/build/
+courier-android-kotlin/local.properties
+courier-android-kotlin/.idea/
+
+# iOS / Swift (courier-ios-swift)
+courier-ios-swift/.build/
+courier-ios-swift/.swiftpm/
+courier-ios-swift/DerivedData/
+courier-ios-swift/**/*.xcuserstate
