@@ -1,5 +1,11 @@
 # Platform E-Commerce & Logistik Omnichannel
 
+## Demonstrasi
+
+https://github.com/user-attachments/assets/54223b24-8711-43a7-8d21-d776cd305baf
+
+https://github.com/user-attachments/assets/d25d31ab-2fb0-4240-a039-e1d06a582963
+
 Monorepo terintegrasi untuk platform **E-Commerce**, **Point of Sale (POS)**, **Warehouse & Accounting ERP**, serta aplikasi kurir *mobile native* **Android** dan **iOS**.
 
 Proyek ini dirancang untuk mensimulasikan arsitektur ritel *omnichannel* tingkat *enterprise* dengan menggabungkan **7 teknologi utama**: **PHP 8.3 (Laravel 11)**, **C# (.NET 8)**, **JavaScript (Vue 3)**, **Kotlin (Android)**, **Swift (iOS)**, **MySQL 8**, dan **MS SQL Server 2022**.
